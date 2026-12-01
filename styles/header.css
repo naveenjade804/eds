@@ -1,0 +1,114 @@
+
+/* Eaton Header */
+
+.eaton-header {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* Utility bar */
+
+.eaton-utility {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #005eb8;
+  color: white;
+  padding: 12px 5%;
+  font-size: 14px;
+}
+
+.eaton-utility a {
+  color: white;
+  text-decoration: none;
+}
+
+.eaton-location {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Main navigation */
+
+.eaton-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 5%;
+  background: white;
+  gap: 25px;
+}
+
+.eaton-logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #005eb8;
+}
+
+.eaton-logo-text {
+  font-size: 36px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.eaton-tagline {
+  font-size: 11px;
+  color: #333;
+}
+
+.eaton-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.eaton-nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.eaton-nav-links a:hover {
+  color: #005eb8;
+}
+
+.eaton-menu-toggle {
+  display: none;
+}
+
+.eaton-search-toggle {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* Responsive navigation */
+
+@media (max-width: 768px) {
+  .eaton-navigation {
+    flex-wrap: wrap;
+  }
+
+  .eaton-menu-toggle {
+    display: block;
+    margin-left: auto;
+    font-size: 24px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+  }
+
+  .eaton-nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .eaton-nav-links.is-open {
+    display: flex;
+  }
+}
