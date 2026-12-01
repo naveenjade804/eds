@@ -1,3 +1,4 @@
+import decorateHeader from './header.js';
 import {
   loadHeader,
   loadFooter,
