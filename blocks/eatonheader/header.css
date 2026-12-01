@@ -1,1 +1,30 @@
 
+.header.block, .header { font-family: Arial, Helvetica, sans-serif; }
+.header .header-utility { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:12px 5%; background:#0867b2; color:#fff; }
+.header .header-utility a { color:#fff; text-decoration:none; }
+.header .header-location { display:flex; align-items:center; gap:8px; white-space:nowrap; font-size:13px; }
+.header .header-location a { opacity:.85; }
+.header .header-search { display:flex; align-items:center; flex:1; max-width:460px; background:#fff; border-radius:5px; overflow:hidden; }
+.header .header-search-label { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+.header .header-search input { width:100%; border:0; padding:10px 12px; font:inherit; color:#222; outline:none; }
+.header .header-search button { border:0; background:#fff; padding:8px 12px; font-size:22px; cursor:pointer; color:#1767a8; }
+.header .header-signin { white-space:nowrap; font-size:14px; }
+.header .header-main { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:18px 5%; background:#fff; }
+.header .header-logo { color:#0867b2; text-decoration:none; display:flex; flex-direction:column; line-height:1; }
+.header .header-logo-word { font-weight:900; font-size:38px; letter-spacing:1px; }
+.header .header-logo-tagline { color:#555; font-size:10px; font-style:italic; text-align:center; margin-top:3px; }
+.header .header-nav { display:flex; align-items:center; gap:24px; }
+.header .header-nav a { color:#222; text-decoration:none; font-size:16px; }
+.header .header-nav a:hover, .header .header-nav a:focus-visible { text-decoration:underline; }
+.header .header-menu-toggle { display:none; border:0; background:transparent; font-size:26px; cursor:pointer; }
+@media (max-width: 760px) {
+  .header .header-utility { flex-wrap:wrap; gap:12px; padding:12px 4%; }
+  .header .header-location { width:100%; }
+  .header .header-search { order:3; flex-basis:100%; max-width:none; }
+  .header .header-main { flex-wrap:wrap; padding:16px 4%; }
+  .header .header-logo-word { font-size:30px; }
+  .header .header-menu-toggle { display:block; margin-left:auto; }
+  .header .header-nav { display:none; width:100%; flex-direction:column; align-items:flex-start; gap:0; }
+  .header .header-nav.is-open { display:flex; }
+  .header .header-nav a { width:100%; padding:12px 0; border-top:1px solid #ddd; }
+}
