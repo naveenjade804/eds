@@ -1,4 +1,20 @@
+.myheader > div:first-child {
+  text-align: center;
+  background-color: #ddd;
+  padding: 20px;
+  font-weight: bold;
+}
 
+/* Content1 and Content2 row */
+.myheader > div:nth-child(2) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.myheader > div:nth-child(2) > div {
+  padding: 20px;
+  border: 1px solid #ccc;
+}
 .header.block, .header { font-family: Arial, Helvetica, sans-serif; }
 .header .header-utility { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:12px 5%; background:#0867b2; color:#fff; }
 .header .header-utility a { color:#fff; text-decoration:none; }
